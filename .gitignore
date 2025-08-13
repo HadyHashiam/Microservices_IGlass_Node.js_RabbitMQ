@@ -1,0 +1,13 @@
+**/.env
+**/photo.jpg
+**/node_modules
+**/venv
+**/RestClient
+**/best.pt
+**/package-lock.json
+
+
+**/node_modules/
+
+# Logs
+**/*.log
