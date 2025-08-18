@@ -4,7 +4,28 @@
 
 ## 📋 Overview
 
-IGlass is an innovative AI-driven eyewear platform that has been evolved from a monolithic architecture to a **microservices-based system**. The platform offers personalized eyewear recommendations based on users' face shapes and styles using deep learning models. Features include virtual try-on technology via Snapchat AR, secure e-commerce functionality, and AI-powered face shape detection using **YOLOv8** and **OpenCV**.
+**IGlass** is a cutting-edge AI-powered eyewear e-commerce platform that revolutionizes the way customers discover and purchase glasses online. Originally built as a monolithic application, IGlass has been strategically transformed into a robust **microservices architecture** to enhance scalability, maintainability, and performance.
+
+### 🎯 What Makes IGlass Special?
+
+IGlass combines advanced artificial intelligence with seamless e-commerce functionality to deliver a personalized shopping experience. The platform leverages **computer vision** and **deep learning** to analyze customers' facial features and provide tailored eyewear recommendations that perfectly complement their unique face shapes and personal style preferences.
+
+### 🚀 Core Innovation
+
+At the heart of IGlass lies a sophisticated AI engine powered by **YOLOv8** (You Only Look Once) object detection model and **OpenCV** image processing libraries. This technological foundation enables real-time face shape classification and intelligent product matching, ensuring customers find their perfect eyewear match with unprecedented accuracy.
+
+### 🛍️ Complete E-commerce Experience
+
+Beyond AI recommendations, IGlass offers a full-featured online shopping platform with secure payment processing via **Stripe**, comprehensive order management, user account systems, and administrative tools. The integration with **Snapchat's AR technology** provides an immersive virtual try-on experience, bridging the gap between online and in-store shopping.
+
+### 🏗️ Modern Architecture
+
+The transition to microservices architecture allows IGlass to:
+- **Scale independently** based on service demand
+- **Deploy updates** without affecting the entire system  
+- **Maintain high availability** with fault isolation
+- **Support diverse technology stacks** optimized for specific functions
+- **Enable rapid development** with autonomous service teams
 
 ## 🏗️ Microservices Architecture
 
